@@ -1,0 +1,15 @@
+[package]
+name = "RacingGameContract"
+version = "1.0.0"
+authors = []
+
+[addresses]
+shaistha_addr="0x49931fa9a5a7e20f0537bd4af0f47190f93861b95757da21da2814572ef48ace"
+[dev-addresses]
+
+[dependencies.AptosFramework]
+git = "https://github.com/aptos-labs/aptos-framework.git"
+rev = "mainnet"
+subdir = "aptos-framework"
+
+[dev-dependencies]
